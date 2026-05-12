@@ -1,0 +1,47 @@
+# Ambiente
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+*.log
+
+# Node / Dashboard
+node_modules/
+dashboard/dist/
+dashboard/.vite/
+
+# Docker volumes (locais)
+postgres_data/
+redis_data/
+media_files/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Alembic versions (gerado automaticamente)
+backend/migrations/versions/*.py
+
+# Arquivos de mídia gerados
+backend/media/
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/

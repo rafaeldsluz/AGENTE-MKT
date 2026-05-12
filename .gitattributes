@@ -1,0 +1,15 @@
+# Normaliza line endings para LF no repositório (compatível com Linux/VPS)
+* text=auto eol=lf
+
+# Binários
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+
+# Scripts shell sempre LF
+*.sh text eol=lf
+Makefile text eol=lf
